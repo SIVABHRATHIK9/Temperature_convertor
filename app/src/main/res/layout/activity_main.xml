@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Temperaturer Convertor"
+        android:textSize="50dp"/>
+
+    <EditText
+        android:id="@+id/tempInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Temperature"
+        android:inputType="numberDecimal"/>
+
+    <Button
+        android:id="@+id/cToFBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Celsius to Fahrenheit"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/fToCBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fahrenheit to Celsius"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/resultText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Result will appear here"
+        android:textSize="20sp"
+        android:layout_marginTop="20dp"/>
+
+
+</LinearLayout>
